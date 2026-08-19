@@ -1,0 +1,30 @@
+- generic [active] [ref=f4e1]:
+  - alert [ref=f4e6]
+  - region "Notifications Alt+T":
+    - alert [ref=f4e46]:
+      - text: Welcome back to the Supper App BPS
+      - progressbar [ref=f4e49]
+  - generic [ref=f4e9]:
+    - generic [ref=f4e10]:
+      - img "Sign In Thumbnail" [ref=f4e11]
+      - heading "Branch Portal Service" [level=2] [ref=f4e13]
+    - generic [ref=f4e15]:
+      - generic [ref=f4e16]:
+        - generic [ref=f4e17]:
+          - img "CBE SuperApp Logo" [ref=f4e18]
+          - heading "Email Verification" [level=3] [ref=f4e50]
+          - paragraph [ref=f4e20]: Please check your inbox and click the link attached to it.
+        - generic [ref=f4e51]:
+          - generic [ref=f4e57]:
+            - heading "Check Your Email" [level=4] [ref=f4e58]
+            - paragraph [ref=f4e59]: We've sent a magic link to your registered email address. Click the link in the email to verify your account and continue.
+          - generic [ref=f4e60]:
+            - paragraph [ref=f4e61]:
+              - text: 5:00
+              - generic [ref=f4e62]: Min
+            - paragraph [ref=f4e63]: You can resend the email after the timer expires
+          - generic [ref=f4e64]:
+            - button "Resend Email" [disabled] [ref=f4e65]
+            - button "Return to Login" [ref=f4e66] [cursor=pointer]
+      - paragraph [ref=f4e42]: Copyright © 2026 CBE Super App | EagleLion System Technology. All rights reserved.
+    - generic [ref=f4e43]: v7.1

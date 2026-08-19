@@ -1,0 +1,29 @@
+- generic [ref=f4e1]:
+  - alert [ref=f4e6]
+  - region "Notifications Alt+T"
+  - generic [ref=f4e9]:
+    - generic [ref=f4e10]:
+      - img "Sign In Thumbnail" [ref=f4e11]
+      - heading "Branch Portal Service" [level=2] [ref=f4e13]
+    - generic [ref=f4e15]:
+      - generic [ref=f4e16]:
+        - generic [ref=f4e17]:
+          - img "CBE SuperApp Logo" [ref=f4e18]
+          - heading "Get Started" [level=3] [ref=f4e19]
+          - paragraph [ref=f4e20]: Welcome to CBE Super App Branch Portal.
+        - generic [ref=f4e21]:
+          - generic [ref=f4e22]:
+            - generic [ref=f4e23]:
+              - generic [ref=f4e25]:
+                - generic [ref=f4e26]: User ID
+                - generic [ref=f4e28]:
+                  - textbox "User ID" [ref=f4e29]:
+                    - /placeholder: Enter Your user ID
+                  - button [ref=f4e32]
+              - generic [ref=f4e44]: User ID is required
+            - link "Forgot Password?" [ref=f4e36] [cursor=pointer]:
+              - /url: /auth/forgot-password
+            - button "Continue" [active] [ref=f4e38] [cursor=pointer]
+          - button "Sign in with SSO" [ref=f4e39] [cursor=pointer]
+      - paragraph [ref=f4e42]: Copyright © 2026 CBE Super App | EagleLion System Technology. All rights reserved.
+    - generic [ref=f4e43]: v7.1

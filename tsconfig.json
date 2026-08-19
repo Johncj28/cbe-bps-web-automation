@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+    "strict": true,
+    "noImplicitAny": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@page-objects/*": ["tests/page-objects/*"],
+      "@fixtures/*": ["tests/fixtures/*"],
+      "@utils/*": ["tests/utils/*"],
+      "@test-data/*": ["tdata/*"]
+    }
+  },
+  "include": [
+    "tests/**/*.ts",
+    "debug/**/*.ts",
+    "config/**/*.ts",
+    "playwright.config.ts"
+  ]
+}
